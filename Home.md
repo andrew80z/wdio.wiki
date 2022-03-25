@@ -1,1 +1,3 @@
-Welcome to the wdio wiki!
+
+start execution
+rm ./allure-results/* && npx wdio run ./wdio.conf.js &&  allure open
